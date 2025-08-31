@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Heart Disease Prediction System</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(to right, #ff9a9e, #fad0c4);
+      margin: 0;
+      padding: 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .container {
+      background: white;
+      padding: 30px;
+      border-radius: 15px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+      max-width: 400px;
+      width: 100%;
+    }
+
+    h2 {
+      text-align: center;
+      color: #d62828;
+    }
+
+    .form-group {
+      margin-bottom: 15px;
+    }
+
+    label {
+      display: block;
+      font-weight: bold;
+      margin-bottom: 5px;
+      color: #333;
+    }
+
+    input, select {
+      width: 100%;
+      padding: 10px;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      outline: none;
+      transition: 0.3s;
+    }
+
+    input:focus, select:focus {
+      border-color: #d62828;
+    }
+
+    .btn {
+      width: 100%;
+      padding: 12px;
+      background: #d62828;
+      border: none;
+      color: white;
+      font-size: 16px;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: #a4161a;
+    }
+
+    .note {
+      text-align: center;
+      font-size: 12px;
+      margin-top: 10px;
+      color: #555;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h2>❤️ Heart Disease Prediction</h2>
+    <form>
+      <div class="form-group">
+        <label for="age">Age</label>
+        <input type="number" id="age" placeholder="Enter age" required>
+      </div>
+      <div class="form-group">
+        <label for="gender">Gender</label>
+        <select id="gender">
+          <option value="">-- Select Gender --</option>
+          <option value="male">Male</option>
+          <option value="female">Female</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label for="bp">Blood Pressure</label>
+        <input type="number" id="bp" placeholder="Enter blood pressure" required>
+      </div>
+      <div class="form-group">
+        <label for="chol">Cholesterol</label>
+        <input type="number" id="chol" placeholder="Enter cholesterol level" required>
+      </div>
+      <div class="form-group">
+        <label for="hr">Max Heart Rate</label>
+        <input type="number" id="hr" placeholder="Enter heart rate" required>
+      </div>
+      <button type="submit" class="btn">Predict</button>
+      <p class="note">*This is a sample UI only, not a real prediction system.</p>
+    </form>
+  </div>
+</body>
+</html>
